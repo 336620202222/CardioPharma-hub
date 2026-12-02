@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CardioPharma Hub — مرجع تعاوني لأمراض القلب للصيادلة وطلبة التخصصات الطبية">
+  <title>Cardiovascular Diseases | CardioPharma Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" id="homeLink"><span class="brand-icon">♥</span><span>Cardio<span class="brand-accent">Pharma</span> Hub</span></a>
+  <nav><a href="#library">المكتبة</a><a href="#about">عن المنصة</a></nav>
+  <div class="account">
+    <span id="userLabel" class="user-label">زائر</span>
+    <button id="authButton" class="btn btn-light">تسجيل الدخول</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">CARDIOVASCULAR DISEASES • PHARMACY • COLLABORATION</div>
+      <h1>مرجع واحد، ومعرفة<br><span>يشارك فيها الجميع.</span></h1>
+      <p>منصة علمية تعاونية تجمع أبحاث ومعلومات أمراض القلب، لتكون مرجعًا منظمًا للصيادلة وطلبة الصيدلة وكل المهتمين بالمجال الطبي.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#library">استكشف أمراض القلب</a><button class="btn btn-outline" id="contributeHero">ساهم بمعلومة</button></div>
+      <div class="hero-note">المحتوى المنشور متاح للقراءة للجميع. المساهمات الجديدة تمر بالمراجعة قبل النشر.</div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="pulse-circle"><div class="heart">♥</div><svg viewBox="0 0 420 110" role="presentation"><polyline points="0,58 75,58 100,58 119,26 144,91 169,10 195,58 240,58 260,43 277,58 420,58"/></svg></div>
+      <div class="visual-caption">Evidence • Learning • Sharing</div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div><strong id="articleCount">—</strong><span>مقال منشور</span></div>
+    <div><strong id="diseaseCount">—</strong><span>موضوع مرضي</span></div>
+    <div><strong>Open</strong><span>للقراءة للجميع</span></div>
+  </section>
+
+  <section id="library" class="section">
+    <div class="section-heading"><div><div class="eyebrow">EXPLORE THE LIBRARY</div><h2>مكتبة Cardiovascular Diseases</h2><p>اختَر التخصص، ثم المرض، ثم الموضوع الذي تريد قراءته.</p></div></div>
+    <div class="search-row"><input id="searchInput" type="search" placeholder="ابحث عن مرض أو موضوع أو كلمة..." aria-label="بحث"><button id="searchClear" class="btn btn-light">مسح</button></div>
+    <div id="categoryGrid" class="category-grid"></div>
+    <div id="diseasePanel" class="content-panel hidden">
+      <div class="panel-heading"><div><span class="eyebrow" id="selectedCategoryLabel">CATEGORY</span><h3 id="selectedCategoryTitle"></h3></div><button id="backCategories" class="btn btn-light">كل التخصصات</button></div>
+      <div id="diseaseGrid" class="disease-grid"></div>
+    </div>
+    <div id="articlePanel" class="content-panel hidden">
+      <div class="panel-heading"><div><span class="eyebrow" id="selectedDiseaseCategory"></span><h3 id="selectedDiseaseTitle"></h3><p id="selectedDiseaseDescription"></p></div><button id="backDiseases" class="btn btn-light">رجوع للأمراض</button></div>
+      <div class="article-layout"><aside id="topicList" class="topic-list"></aside><article id="articleView" class="article-view"><div class="empty-state">اختَر عنوانًا من القائمة لعرض محتواه.</div></article></div>
+    </div>
+    <div id="searchResults" class="search-results hidden"></div>
+  </section>
+
+  <section id="contribute" class="contribute-section">
+    <div class="contribute-copy"><div class="eyebrow">BUILD THE KNOWLEDGE TOGETHER</div><h2>عندك بحث أو محتوى علمي؟<br>خليه جزء من المرجع.</h2><p>سجّل الدخول، أضف المرض والعنوان والمحتوى والمراجع. سيظهر المحتوى للزوار بعد مراجعته واعتماده من إدارة الموقع.</p><ul><li>كل زميل يقدر يضيف مساهمة باسمه.</li><li>إضافة المراجع العلمية إلزامية.</li><li>النشر بعد المراجعة للحفاظ على جودة المحتوى.</li></ul></div>
+    <div class="contribute-card"><div class="card-icon">＋</div><h3>شارك بمعلومة علمية</h3><p>ابدأ بمساهمة جديدة في مكتبة Cardiovascular Diseases.</p><button id="contributeButton" class="btn btn-primary btn-block">إضافة مساهمة</button><small>يتطلب حسابًا مجانيًا.</small></div>
+  </section>
+
+  <section id="about" class="about-strip"><div class="about-icon">✚</div><div><h3>هدف CardioPharma Hub</h3><p>تجميع المعرفة الطبية المتعلقة بأمراض القلب في مكان واحد، مع التركيز على المعلومات التي تهم الممارسة الصيدلية والتعلم متعدد التخصصات.</p></div></section>
+  <footer><strong>CardioPharma Hub</strong><span>Cardiovascular Diseases — منصة تعليمية تعاونية مستقلة. ليست بديلًا عن التقييم الطبي أو الإرشادات السريرية المعتمدة.</span></footer>
+</main>
+
+<!-- Authentication dialog -->
+<dialog id="authDialog" class="modal">
+  <form method="dialog" class="modal-box" id="authForm">
+    <button class="modal-close" value="cancel" aria-label="إغلاق">×</button>
+    <div class="eyebrow">YOUR CONTRIBUTOR ACCOUNT</div><h2 id="authTitle">تسجيل الدخول</h2>
+    <p class="muted">لإضافة الأبحاث والمحتوى إلى المكتبة.</p>
+    <label>البريد الإلكتروني<input id="authEmail" type="email" required placeholder="name@example.com"></label>
+    <label>كلمة المرور<input id="authPassword" type="password" required minlength="6" placeholder="6 أحرف على الأقل"></label>
+    <div class="modal-actions"><button type="button" id="authSubmit" class="btn btn-primary btn-block">دخول</button><button type="button" id="switchAuth" class="text-button">إنشاء حساب جديد</button></div>
+    <p id="authMessage" class="form-message" role="status"></p>
+  </form>
+</dialog>
+
+<!-- Contribution dialog -->
+<dialog id="contributionDialog" class="modal modal-wide">
+  <form method="dialog" class="modal-box" id="contributionForm">
+    <button class="modal-close" value="cancel" aria-label="إغلاق">×</button>
+    <div class="eyebrow">NEW KNOWLEDGE CONTRIBUTION</div><h2>إضافة محتوى علمي</h2>
+    <p class="muted">اكتب جزءًا واحدًا محددًا من موضوع المرض. أضف مصادر يمكن للمراجع التحقق منها.</p>
+    <div class="form-grid">
+      <label>التخصص
+        <select id="formCategory">
+          <option value="Arrhythmia">Arrhythmia — اضطرابات نظم القلب</option>
+          <option value="Ischemic Heart Disease">Ischemic Heart Disease</option>
+          <option value="Heart Failure">Heart Failure</option>
+          <option value="Valvular Heart Disease">Valvular Heart Disease</option>
+          <option value="Congenital Heart Disease">Congenital Heart Disease</option>
+          <option value="Other Cardiovascular Diseases">Other Cardiovascular Diseases</option>
+        </select>
+      </label>
+      <label>اسم المرض (بالإنجليزية)<input id="formDisease" required list="diseaseSuggestions" placeholder="مثال: Wolff-Parkinson-White Syndrome"><datalist id="diseaseSuggestions">
+        <option>Wolff-Parkinson-White Syndrome</option><option>Atrial Fibrillation</option><option>Atrial Flutter</option><option>Supraventricular Tachycardia</option><option>AVNRT</option><option>AVRT</option><option>Ventricular Tachycardia</option><option>Ventricular Fibrillation</option><option>Bradyarrhythmias</option><option>Long QT Syndrome</option>
+      </datalist></label>
+      <label>عنوان الجزء / Topic<input id="formTopic" required placeholder="مثال: Diagnosis أو Risk Stratification"></label>
+      <label>اسم المساهم<input id="formAuthor" placeholder="اسمك كما تريد ظهوره (اختياري)"></label>
+    </div>
+    <label>المحتوى العلمي<textarea id="formContent" required rows="8" placeholder="اكتب المعلومات هنا بوضوح، ويمكنك استخدام عناوين ونقاط..."></textarea></label>
+    <label>المراجع العلمية (رابط لكل مصدر أو بياناته)<textarea id="formReferences" required rows="3" placeholder="ضع رابط guideline أو review أو مصدر علمي موثوق..."></textarea></label>
+    <div class="notice">سيتم حفظ المساهمة كـ Pending ولن تظهر للعامة إلا بعد مراجعتها واعتمادها من الإدارة. لا تضف بيانات مرضى أو أي معلومات شخصية.</div>
+    <div class="modal-actions"><button type="button" id="submitContribution" class="btn btn-primary">إرسال للمراجعة</button><button type="button" id="cancelContribution" class="btn btn-light">إلغاء</button></div>
+    <p id="contributionMessage" class="form-message" role="status"></p>
+  </form>
+</dialog>
+
+<!-- Admin review panel -->
+<dialog id="adminDialog" class="modal modal-wide">
+ <div class="modal-box"><button class="modal-close" id="closeAdmin" aria-label="إغلاق">×</button><div class="eyebrow">EDITOR WORKSPACE</div><h2>مراجعة المساهمات</h2><p class="muted">راجع دقة المعلومات والمراجع قبل اعتماد النشر.</p><div id="pendingList"></div></div>
+</dialog>
+
+<div id="toast" class="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</body>
+</html>
